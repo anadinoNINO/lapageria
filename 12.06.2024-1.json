@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Jordan",
+    "age": 4,
+    "address": {
+        "street": "Tamara Turnpike",
+        "city": "West Markstad",
+        "state": "Virginia",
+        "zip": "19556"
+    },
+    "contact": {
+        "phone": "363-216-4292",
+        "servicePhone": "800102671"
+    },
+    "birthday": "2021-10-05",
+    "ip": "195.166.53.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman natural power more. Dog visit summer dinner move.\nSo decade become color. Almost mind chance him.",
+        "bio": "Eight style likely these big. About meeting party from. Painting attack father a.\nPolitical rule form pay claim safe professor. Now hour bag short."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
