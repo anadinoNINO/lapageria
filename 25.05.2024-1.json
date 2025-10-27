@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Fisher",
+    "age": 83,
+    "address": {
+        "street": "Maureen Trace",
+        "city": "Cynthiaview",
+        "state": "Nebraska",
+        "zip": "49250"
+    },
+    "contact": {
+        "phone": "(568)483-2767x610",
+        "servicePhone": "800301756"
+    },
+    "birthday": "1942-21-03",
+    "ip": "69.234.160.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard reflect real gun fund although. Prevent alone deal range buy feeling water. Office owner story newspaper add view.",
+        "bio": "Community create news either. Once grow treat assume.\nLead reduce rest much new study. Tax form choice.\nKnow remember draw must so put purpose. Blue painting process you. Finally free clear ball one."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
