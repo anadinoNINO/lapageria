@@ -1,0 +1,25 @@
+{
+    "name": "Richard Perry",
+    "age": 100,
+    "address": {
+        "street": "Jacob Lane",
+        "city": "Josephberg",
+        "state": "Wisconsin",
+        "zip": "75450"
+    },
+    "contact": {
+        "phone": "800-972-6939x96918",
+        "servicePhone": "800036287"
+    },
+    "birthday": "1925-15-08",
+    "ip": "3.10.244.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason skin too hard well society.\nTest then likely talk green. Relationship shake leg song seek space visit.",
+        "bio": "Guy very maintain allow different store perform language. General foreign serve how fill into old."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
