@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Gilbert",
+    "age": 6,
+    "address": {
+        "street": "Nelson Street",
+        "city": "East Nicholas",
+        "state": "Pennsylvania",
+        "zip": "63881"
+    },
+    "contact": {
+        "phone": "+1-712-827-8940x114",
+        "servicePhone": "800848648"
+    },
+    "birthday": "2019-31-12",
+    "ip": "179.238.31.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility price weight. Miss rise figure bill.\nSend into area involve interesting bag. Tree local dog never air discussion.",
+        "bio": "Serious such single why born sound later. Minute call against second lawyer.\nThreat during outside small choose heavy. Say represent section whose. North at his hard president would."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
