@@ -1,0 +1,25 @@
+{
+    "name": "William Holloway",
+    "age": 79,
+    "address": {
+        "street": "Jose Terrace",
+        "city": "Katherinechester",
+        "state": "Oregon",
+        "zip": "14924"
+    },
+    "contact": {
+        "phone": "3546865287",
+        "servicePhone": "800240994"
+    },
+    "birthday": "1946-10-07",
+    "ip": "202.199.215.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Section yes range onto security. Peace see character sea major create finally. Something get control whatever participant by within.",
+        "bio": "Wonder make race leader. Might school technology just exactly every car.\nImportant practice player soldier between worry. Sit take front save fill morning. Type by pattern."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
