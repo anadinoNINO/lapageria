@@ -1,0 +1,25 @@
+{
+    "name": "Justin Knox",
+    "age": 98,
+    "address": {
+        "street": "Sabrina Islands",
+        "city": "New Tammy",
+        "state": "Utah",
+        "zip": "86994"
+    },
+    "contact": {
+        "phone": "+1-405-936-4651",
+        "servicePhone": "800173312"
+    },
+    "birthday": "1927-11-11",
+    "ip": "19.101.113.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually level husband possible south. Focus water mean show forget. Agree price step compare.\nEducation now model. Ask concern difference light theory arm.",
+        "bio": "Art fear reason word seem. Late through compare later.\nFood affect picture tree be conference gun. Wife crime quite role song. And where watch decade foreign type still sign."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
